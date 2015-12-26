@@ -1,1 +1,1 @@
-![](https://drive.google.com/a/geolab.edu.ge/file/d/0B88Mmc-A9URcdUt1d2w2a1lSa1k/view)
+[https://drive.google.com/a/geolab.edu.ge/file/d/0B88Mmc-A9URcdUt1d2w2a1lSa1k/view](https://drive.google.com/a/geolab.edu.ge/file/d/0B88Mmc-A9URcdUt1d2w2a1lSa1k/view)
